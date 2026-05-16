@@ -1,0 +1,168 @@
+page { background: #f5f5f7; }
+.container { padding: 20rpx 0 40rpx; min-height:100vh; }
+.theme-dark { background:#0a0a16; color:#f0f0f5; }
+.theme-light { background:#f5f5f7; color:#1a1a2e; }
+
+/* 搜索栏 */
+.search-bar { display:flex; align-items:center; gap:16rpx; padding:0 24rpx 24rpx; }
+.search-box { flex:1; display:flex; align-items:center; background:#14142a; border-radius:44rpx; padding:18rpx 24rpx; gap:12rpx; border:1rpx solid rgba(255,255,255,0.05); }
+.search-box input { flex:1; font-size:26rpx; color:#fff; }
+.s-icon { font-size:28rpx; }
+.s-ph { color:#6a6a8a; }
+.msg-btn { width:72rpx; height:72rpx; border-radius:50%; background:#14142a; display:flex; align-items:center; justify-content:center; font-size:34rpx; position:relative; border:1rpx solid rgba(255,255,255,0.05); }
+.msg-badge { position:absolute; top:-4rpx; right:-4rpx; width:32rpx; height:32rpx; background:#ef4444; border-radius:50%; font-size:18rpx; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; border:3rpx solid #0a0a16; }
+
+/* Banner */
+.banner-swiper { height:320rpx; margin:0 24rpx 16rpx; border-radius:24rpx; overflow:hidden; }
+.banner-slide { height:calc(100% - 4rpx); border-radius:24rpx; overflow:hidden; }
+.banner-img { width:100%; height:100%; }
+
+/* DeepSeek风格Banner卡片 */
+.banner-card { height:calc(100% - 4rpx); border-radius:24rpx; position:relative; overflow:hidden; }
+.banner-card.banner-purple { background:linear-gradient(135deg,#1a1040 0%,#0d1a3a 50%,#101a30 100%); border:1rpx solid rgba(139,92,246,0.25); }
+.banner-card.banner-pink { background:linear-gradient(135deg,#200a2a 0%,#1a1035 50%,#0a1a2a 100%); border:1rpx solid rgba(236,72,153,0.25); }
+.banner-card.banner-cyan { background:linear-gradient(135deg,#0a1a2a 0%,#101a30 50%,#1a0a20 100%); border:1rpx solid rgba(6,214,240,0.25); }
+.banner-glow { position:absolute; width:200rpx; height:200rpx; border-radius:50%; filter:blur(100rpx); opacity:0.5; bottom:-60rpx; right:-40rpx; pointer-events:none; }
+.banner-purple .banner-glow { background:#8b5cf6; }
+.banner-pink .banner-glow { background:#ec4899; }
+.banner-cyan .banner-glow { background:#06d6f0; }
+.banner-content { padding:30rpx; display:flex; justify-content:space-between; align-items:center; height:100%; position:relative; z-index:2; }
+.banner-text { flex:1; }
+.banner-tag { display:inline-block; font-size:20rpx; padding:6rpx 20rpx; border-radius:24rpx; font-weight:700; letter-spacing:1rpx; margin-bottom:16rpx; }
+.banner-purple .banner-tag { background:rgba(139,92,246,0.3); color:#c4b5fd; }
+.banner-pink .banner-tag { background:rgba(236,72,153,0.3); color:#f9a8d4; }
+.banner-cyan .banner-tag { background:rgba(6,214,240,0.3); color:#67e8f9; }
+.banner-title { font-size:36rpx; font-weight:800; color:#fff; letter-spacing:1rpx; line-height:1.3; white-space:pre-line; }
+.banner-sub { font-size:22rpx; color:#b0b0c8; margin-top:8rpx; letter-spacing:0.5rpx; }
+.banner-emoji { font-size:120rpx; z-index:2; filter:drop-shadow(0 16rpx 40rpx rgba(0,0,0,0.4)); }
+
+/* Banner指示点 */
+.banner-dots { display:flex; justify-content:center; gap:12rpx; padding:12rpx 0 24rpx; }
+.banner-dot { width:12rpx; height:12rpx; border-radius:6rpx; background:rgba(255,255,255,0.2); transition:all 0.3s; }
+.banner-dot.active { width:40rpx; background:#8b5cf6; box-shadow:0 0 16rpx rgba(139,92,246,0.6); }
+
+/* 分类 */
+.categories { display:grid; grid-template-columns:repeat(4,1fr); gap:20rpx; padding:0 24rpx 28rpx; }
+.cate-item { display:flex; flex-direction:column; align-items:center; gap:12rpx; }
+.cate-icon { width:96rpx; height:96rpx; border-radius:28rpx; display:flex; align-items:center; justify-content:center; font-size:44rpx; position:relative; box-shadow:0 8rpx 20rpx rgba(0,0,0,0.3); border:1rpx solid rgba(255,255,255,0.06); }
+.hot-dot { position:absolute; top:-4rpx; right:-4rpx; width:18rpx; height:18rpx; background:#ef4444; border-radius:50%; border:3rpx solid #0a0a16; }
+.cate-name { font-size:22rpx; color:#a0a0c0; }
+
+/* 快速匹配 */
+.quick-match { display:flex; gap:20rpx; padding:0 24rpx 30rpx; }
+.qm-btn { flex:1; height:92rpx; border-radius:24rpx; display:flex; align-items:center; justify-content:center; font-size:28rpx; font-weight:600; }
+.qm-random { background:linear-gradient(135deg,#8b5cf6,#6366f1); color:#fff; box-shadow:0 8rpx 30rpx rgba(139,92,246,0.4); }
+.qm-specify { background:#14142a; border:1rpx solid #8b5cf6; color:#a78bfa; }
+
+/* 区域标题 */
+.section-hd { display:flex; justify-content:space-between; align-items:center; padding:0 24rpx 18rpx; }
+.section-title { font-size:30rpx; font-weight:700; color:#f0f0f5; padding-left:16rpx; border-left:6rpx solid #8b5cf6; }
+.section-more { font-size:22rpx; color:#6a6a8a; }
+
+/* 标签 */
+.tabs { display:flex; white-space:nowrap; padding:0 24rpx 24rpx; }
+.tab-chip { display:inline-block; padding:14rpx 28rpx; border-radius:30rpx; font-size:24rpx; background:rgba(255,255,255,0.04); color:#a0a0c0; margin-right:14rpx; border:1rpx solid rgba(255,255,255,0.06); }
+.tab-chip.active { background:#8b5cf6; color:#fff; border-color:transparent; box-shadow:0 6rpx 20rpx rgba(139,92,246,0.4); }
+
+/* 陪玩卡片 */
+.player-list { padding:0 24rpx; }
+.player-card { display:flex; align-items:center; background:#14142a; border-radius:24rpx; padding:24rpx; margin-bottom:20rpx; gap:20rpx; border:1rpx solid rgba(255,255,255,0.04); }
+.player-avatar { position:relative; flex-shrink:0; }
+.avatar-circle { width:96rpx; height:96rpx; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:38rpx; font-weight:bold; color:#fff; border:3rpx solid rgba(255,255,255,0.1); }
+.online-dot { position:absolute; bottom:4rpx; right:4rpx; width:24rpx; height:24rpx; border-radius:50%; border:4rpx solid #14142a; }
+.online-dot.on { background:#10b981; box-shadow:0 0 12rpx rgba(16,185,129,0.6); }
+.online-dot.busy { background:#f97316; }
+.online-dot.off { background:#555; }
+.player-info { flex:1; min-width:0; }
+.player-top { display:flex; align-items:center; gap:10rpx; margin-bottom:6rpx; flex-wrap:wrap; }
+.player-name { font-size:28rpx; font-weight:700; color:#f0f0f5; }
+.player-badge { font-size:18rpx; padding:2rpx 12rpx; border-radius:8rpx; font-weight:600; }
+.badge-vip { background:linear-gradient(135deg,#ffd700,#ff9f43); color:#1a0a00; }
+.badge-new { background:rgba(6,214,240,0.2); color:#06d6f0; border:1rpx solid rgba(6,214,240,0.3); }
+.player-level { font-size:20rpx; color:#a78bfa; background:rgba(139,92,246,0.12); padding:2rpx 12rpx; border-radius:8rpx; }
+.player-game { font-size:22rpx; color:#6a6a8a; margin-bottom:8rpx; }
+.player-tags { display:flex; gap:10rpx; margin-bottom:8rpx; flex-wrap:wrap; }
+.p-tag { font-size:20rpx; color:#a0a0c0; background:rgba(255,255,255,0.05); padding:4rpx 14rpx; border-radius:8rpx; border:1rpx solid rgba(255,255,255,0.06); }
+.p-tag.hl { background:rgba(139,92,246,0.1); color:#a78bfa; border-color:rgba(139,92,246,0.2); }
+.player-stats { display:flex; gap:16rpx; font-size:20rpx; color:#6a6a8a; }
+.player-right { display:flex; flex-direction:column; align-items:center; flex-shrink:0; gap:10rpx; }
+.fav-btn { font-size:28rpx; opacity:0.4; }
+.fav-btn.liked { opacity:1; }
+.player-price { font-size:36rpx; color:#f59e0b; font-weight:800; }
+.price-unit { font-size:20rpx; font-weight:normal; color:#6a6a8a; }
+.order-btn { background:linear-gradient(135deg,#8b5cf6,#6366f1); color:#fff; font-size:22rpx; padding:12rpx 28rpx; border-radius:30rpx; font-weight:600; box-shadow:0 6rpx 16rpx rgba(139,92,246,0.35); }
+.order-btn.disabled { background:#333; color:#666; box-shadow:none; }
+
+/* 排行榜 */
+.rank-list { padding:0 24rpx; }
+.rank-item { display:flex; align-items:center; gap:18rpx; padding:18rpx 20rpx; background:rgba(255,255,255,0.02); border-radius:20rpx; margin-bottom:12rpx; }
+.rank-num { width:44rpx; height:44rpx; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:22rpx; color:#a0a0c0; background:rgba(255,255,255,0.06); }
+.rank-num.gold { background:linear-gradient(135deg,#f59e0b,#d97706); color:#1a1a20; box-shadow:0 4rpx 14rpx rgba(245,158,11,0.4); }
+.rank-num.silver { background:linear-gradient(135deg,#94a3b8,#64748b); color:#1a1a20; }
+.rank-num.bronze { background:linear-gradient(135deg,#cd7f32,#a0522d); color:#1a1a20; }
+.rank-avatar { width:64rpx; height:64rpx; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32rpx; background:rgba(255,255,255,0.04); }
+.rank-info { flex:1; min-width:0; }
+.rank-name { font-size:26rpx; font-weight:700; color:#e0e0f0; display:block; }
+.rank-desc { font-size:20rpx; color:#6a6a8a; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; display:block; }
+.rank-price { font-size:26rpx; font-weight:800; color:#f59e0b; flex-shrink:0; }
+
+/* 平台保障 */
+.guarantee { display:grid; grid-template-columns:repeat(4,1fr); gap:12rpx; margin:30rpx 24rpx; background:#14142a; border-radius:24rpx; padding:28rpx 16rpx; }
+.g-item { display:flex; flex-direction:column; align-items:center; gap:8rpx; font-size:20rpx; color:#a0a0c0; }
+.g-icon { font-size:36rpx; }
+
+/* ========== Light Theme ========== */
+.theme-light .search-box { background:#fff; border-color:#e5e5e5; }
+.theme-light .search-box input { color:#333; }
+.theme-light .s-ph { color:#999; }
+.theme-light .msg-btn { background:#fff; border-color:#e5e5e5; }
+.theme-light .msg-badge { border-color:#f5f5f7; }
+
+.theme-light .banner-card.banner-purple { background:linear-gradient(135deg,#ede9fe 0%,#e0e7ff 100%); border-color:rgba(139,92,246,0.3); }
+.theme-light .banner-card.banner-pink { background:linear-gradient(135deg,#fce7f3 0%,#ede9fe 100%); border-color:rgba(236,72,153,0.3); }
+.theme-light .banner-card.banner-cyan { background:linear-gradient(135deg,#e0f2fe 0%,#ecfeff 100%); border-color:rgba(6,182,212,0.3); }
+.theme-light .banner-title { color:#1a1a2e; }
+.theme-light .banner-sub { color:#666; }
+.theme-light .banner-purple .banner-tag { background:rgba(139,92,246,0.15); color:#7c3aed; }
+.theme-light .banner-pink .banner-tag { background:rgba(236,72,153,0.15); color:#db2777; }
+.theme-light .banner-cyan .banner-tag { background:rgba(6,182,212,0.15); color:#0891b2; }
+.theme-light .banner-glow { opacity:0.2; }
+
+.theme-light .banner-dot { background:rgba(0,0,0,0.15); }
+.theme-light .banner-dot.active { background:#3b82f6; box-shadow:0 0 12rpx rgba(59,130,246,0.4); }
+
+.theme-light .cate-icon { box-shadow:0 4rpx 12rpx rgba(0,0,0,0.08); border-color:#e5e5e5; }
+.theme-light .hot-dot { border-color:#f5f5f7; }
+.theme-light .cate-name { color:#666; }
+
+.theme-light .qm-random { background:linear-gradient(135deg,#3b82f6,#2563eb); box-shadow:0 6rpx 20rpx rgba(59,130,246,0.3); }
+.theme-light .qm-specify { background:#fff; border-color:#3b82f6; color:#3b82f6; }
+
+.theme-light .section-title { color:#1a1a2e; border-left-color:#3b82f6; }
+.theme-light .section-more { color:#999; }
+
+.theme-light .tab-chip { background:#fff; color:#666; border-color:#e5e5e5; }
+.theme-light .tab-chip.active { background:#3b82f6; color:#fff; border-color:transparent; box-shadow:0 4rpx 12rpx rgba(59,130,246,0.3); }
+
+.theme-light .player-card { background:#fff; border-color:#eee; box-shadow:0 2rpx 8rpx rgba(0,0,0,0.04); }
+.theme-light .online-dot { border-color:#fff; }
+.theme-light .player-name { color:#1a1a2e; }
+.theme-light .player-level { color:#3b82f6; background:rgba(59,130,246,0.08); }
+.theme-light .player-game { color:#999; }
+.theme-light .p-tag { color:#666; background:#f5f5f7; border-color:#e5e5e5; }
+.theme-light .p-tag.hl { background:rgba(59,130,246,0.08); color:#3b82f6; border-color:rgba(59,130,246,0.2); }
+.theme-light .player-stats { color:#999; }
+.theme-light .player-price { color:#e65100; }
+.theme-light .price-unit { color:#999; }
+.theme-light .order-btn { background:linear-gradient(135deg,#3b82f6,#2563eb); box-shadow:0 4rpx 12rpx rgba(59,130,246,0.3); }
+.theme-light .order-btn.disabled { background:#e5e5e5; color:#999; box-shadow:none; }
+
+.theme-light .rank-item { background:#fff; }
+.theme-light .rank-num { color:#666; background:#f0f0f0; }
+.theme-light .rank-avatar { background:#f5f5f7; }
+.theme-light .rank-name { color:#1a1a2e; }
+.theme-light .rank-desc { color:#999; }
+.theme-light .rank-price { color:#e65100; }
+
+.theme-light .guarantee { background:#fff; box-shadow:0 2rpx 8rpx rgba(0,0,0,0.04); }
+.theme-light .g-item { color:#666; }

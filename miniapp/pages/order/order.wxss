@@ -1,0 +1,81 @@
+page { background: #f5f5f7; }
+.container { padding: 20rpx 24rpx 40rpx; min-height:100vh; }
+.theme-dark { background:#0a0a16; color:#f0f0f5; }
+.theme-light { background:#f5f5f7; color:#1a1a2e; }
+
+.page-title { font-size:36rpx; font-weight:800; color:#f0f0f5; margin-bottom:28rpx; }
+
+/* 空状态 */
+.empty { display:flex; flex-direction:column; align-items:center; padding:120rpx 0; }
+.empty-icon { font-size:80rpx; margin-bottom:20rpx; }
+.empty-text { font-size:30rpx; color:#a0a0c0; margin-bottom:10rpx; }
+.empty-sub { font-size:24rpx; color:#6a6a8a; }
+
+/* 订单卡片 */
+.order-list { }
+.order-card { background:#14142a; border-radius:20rpx; padding:24rpx; margin-bottom:20rpx; border:1rpx solid rgba(255,255,255,0.05); }
+.order-hd { display:flex; justify-content:space-between; align-items:center; margin-bottom:16rpx; }
+.order-no { font-size:22rpx; color:#6a6a8a; }
+.order-status { font-size:22rpx; padding:4rpx 16rpx; border-radius:8rpx; font-weight:600; }
+.order-status.pending { background:rgba(245,158,11,0.15); color:#f59e0b; }
+.order-status.success { background:rgba(16,185,129,0.15); color:#10b981; }
+.order-status.cancelled { background:rgba(107,114,128,0.15); color:#6b7280; }
+.order-status.dispute { background:rgba(239,68,68,0.15); color:#ef4444; }
+.order-status.info { background:rgba(139,92,246,0.15); color:#a78bfa; }
+.order-bd { margin-bottom:12rpx; }
+.order-price { font-size:40rpx; font-weight:800; color:#f59e0b; display:block; margin-bottom:6rpx; }
+.order-desc { font-size:22rpx; color:#a0a0c0; }
+.order-ft { }
+.order-time { font-size:20rpx; color:#6a6a8a; }
+
+/* 创建订单 */
+.create-card { background:#14142a; border-radius:20rpx; padding:24rpx; margin-bottom:20rpx; border:1rpx solid rgba(255,255,255,0.05); }
+.create-row { display:flex; align-items:center; justify-content:space-between; padding:18rpx 0; border-bottom:1rpx solid rgba(255,255,255,0.04); }
+.create-row:last-child { border-bottom:none; }
+.create-label { font-size:26rpx; color:#a0a0c0; width:120rpx; }
+.create-value { font-size:26rpx; color:#f0f0f5; font-weight:600; }
+.create-value.price { color:#f59e0b; }
+
+/* 数量控制 */
+.qty-control { display:flex; align-items:center; gap:16rpx; }
+.qty-btn { width:56rpx; height:56rpx; border-radius:50%; background:rgba(139,92,246,0.15); color:#a78bfa; display:flex; align-items:center; justify-content:center; font-size:28rpx; font-weight:700; }
+.qty-input { width:80rpx; text-align:center; font-size:28rpx; color:#f0f0f5; background:rgba(255,255,255,0.05); border-radius:12rpx; padding:8rpx; }
+
+/* 下单方式 */
+.type-btns { display:flex; gap:12rpx; }
+.type-btn { padding:10rpx 24rpx; border-radius:20rpx; font-size:22rpx; background:rgba(255,255,255,0.05); color:#a0a0c0; border:1rpx solid rgba(255,255,255,0.06); }
+.type-btn.active { background:rgba(139,92,246,0.15); color:#a78bfa; border-color:#8b5cf6; }
+
+/* 备注 */
+.remark-input { flex:1; font-size:24rpx; color:#f0f0f5; text-align:right; }
+
+/* 底部支付栏 */
+.total-bar { position:fixed; bottom:0; left:0; right:0; display:flex; align-items:center; justify-content:space-between; padding:20rpx 24rpx; background:#14142a; border-top:1rpx solid rgba(255,255,255,0.06); }
+.total-info { }
+.total-label { font-size:24rpx; color:#a0a0c0; margin-right:10rpx; }
+.total-price { font-size:40rpx; font-weight:800; color:#f59e0b; }
+.submit-btn { background:linear-gradient(135deg,#8b5cf6,#6366f1); color:#fff; font-size:28rpx; padding:18rpx 48rpx; border-radius:40rpx; font-weight:600; box-shadow:0 8rpx 30rpx rgba(139,92,246,0.4); }
+
+/* ========== Light Theme ========== */
+.theme-light .page-title { color:#1a1a2e; }
+.theme-light .empty-text { color:#666; }
+.theme-light .empty-sub { color:#999; }
+.theme-light .order-card { background:#fff; border-color:#eee; box-shadow:0 2rpx 8rpx rgba(0,0,0,0.04); }
+.theme-light .order-no { color:#999; }
+.theme-light .order-price { color:#e65100; }
+.theme-light .order-desc { color:#666; }
+.theme-light .order-time { color:#999; }
+.theme-light .create-card { background:#fff; border-color:#eee; box-shadow:0 2rpx 8rpx rgba(0,0,0,0.04); }
+.theme-light .create-row { border-bottom-color:#f0f0f0; }
+.theme-light .create-label { color:#666; }
+.theme-light .create-value { color:#1a1a2e; }
+.theme-light .create-value.price { color:#e65100; }
+.theme-light .qty-btn { background:rgba(59,130,246,0.1); color:#3b82f6; }
+.theme-light .qty-input { color:#1a1a2e; background:#f5f5f7; }
+.theme-light .type-btn { background:#f5f5f7; color:#666; border-color:#e5e5e5; }
+.theme-light .type-btn.active { background:rgba(59,130,246,0.08); color:#3b82f6; border-color:#3b82f6; }
+.theme-light .remark-input { color:#1a1a2e; }
+.theme-light .total-bar { background:#fff; border-top-color:#eee; }
+.theme-light .total-label { color:#666; }
+.theme-light .total-price { color:#e65100; }
+.theme-light .submit-btn { background:linear-gradient(135deg,#3b82f6,#2563eb); box-shadow:0 6rpx 20rpx rgba(59,130,246,0.3); }

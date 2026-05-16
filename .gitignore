@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Uploads (local dev)
+server/uploads/
+
+# miniapp
+miniapp/unpackage/
+miniapp/deepseek_html_*.html
+
+# misc
+*.pid
+*.seed
+*.pid.lock
+coverage/
+.nyc_output/
+
+# Claude
+.claude/

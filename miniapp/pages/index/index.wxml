@@ -1,0 +1,125 @@
+<view class="container {{theme==='light'?'theme-light':'theme-dark'}}">
+  <!-- 搜索栏 -->
+  <view class="search-bar">
+    <view class="search-box">
+      <text class="s-icon">🔍</text>
+      <input placeholder="搜索陪玩大神 / 游戏 / ID" placeholder-class="s-ph" disabled bindtap="onSearch"/>
+    </view>
+    <view class="msg-btn" bindtap="onMessage">💬<view class="msg-badge">3</view></view>
+  </view>
+
+  <!-- Banner -->
+  <swiper class="banner-swiper" indicator-dots="{{false}}" autoplay circular interval="4000" bindchange="onBannerChange">
+    <!-- 后台配置的图片Banner -->
+    <swiper-item wx:for="{{banners}}" wx:key="id" wx:if="{{!useDefault}}" bindtap="onBannerTap" data-item="{{item}}">
+      <view class="banner-slide">
+        <image class="banner-img" src="{{item.imageUrl}}" mode="aspectFill" />
+      </view>
+    </swiper-item>
+    <!-- 默认DeepSeek风格Banner -->
+    <swiper-item wx:for="{{defaultBanners}}" wx:key="id" wx:if="{{useDefault}}" bindtap="onBannerTap" data-item="{{item}}">
+      <view class="banner-card banner-{{item.theme}}">
+        <view class="banner-glow"></view>
+        <view class="banner-content">
+          <view class="banner-text">
+            <view class="banner-tag">{{item.tag}}</view>
+            <view class="banner-title">{{item.title}}</view>
+            <view class="banner-sub">{{item.sub}}</view>
+          </view>
+          <view class="banner-emoji">{{item.emoji}}</view>
+        </view>
+      </view>
+    </swiper-item>
+  </swiper>
+  <!-- Banner指示点 -->
+  <view class="banner-dots">
+    <view wx:for="{{useDefault ? defaultBanners : banners}}" wx:key="id" class="banner-dot {{bannerIndex === index ? 'active' : ''}}"></view>
+  </view>
+
+  <!-- 分类 -->
+  <view class="categories">
+    <view class="cate-item" wx:for="{{categories}}" wx:key="name" bindtap="onCateClick" data-name="{{item.name}}">
+      <view class="cate-icon" style="background:{{item.color}}">
+        {{item.icon}}
+        <view wx:if="{{item.hot}}" class="hot-dot"></view>
+      </view>
+      <text class="cate-name">{{item.name}}</text>
+    </view>
+  </view>
+
+  <!-- 快速匹配 -->
+  <view class="quick-match">
+    <view class="qm-btn qm-random" bindtap="onQuickMatch">🎲 快速匹配</view>
+    <view class="qm-btn qm-specify">🎯 指定陪玩</view>
+  </view>
+
+  <!-- 推荐大神 -->
+  <view class="section-hd">
+    <view class="section-title">推荐大神</view>
+    <text class="section-more">更多 ›</text>
+  </view>
+
+  <!-- 标签 -->
+  <scroll-view scroll-x class="tabs">
+    <view class="tab-chip {{currentTab===index?'active':''}}" wx:for="{{tabs}}" wx:key="index" bindtap="onTabChange" data-idx="{{index}}">{{item}}</view>
+  </scroll-view>
+
+  <!-- 陪玩列表 -->
+  <view class="player-list">
+    <view class="player-card" wx:for="{{players}}" wx:key="name">
+      <view class="player-avatar">
+        <view class="avatar-circle" style="background:{{item.color}}">{{item.name[0]}}</view>
+        <view class="online-dot {{item.online}}"></view>
+      </view>
+      <view class="player-info">
+        <view class="player-top">
+          <text class="player-name">{{item.name}}</text>
+          <text class="player-badge badge-{{item.badge}}">{{item.badge=='vip'?'VIP':'NEW'}}</text>
+          <text class="player-level">{{item.level}}</text>
+        </view>
+        <view class="player-game">{{item.game}}</view>
+        <view class="player-tags">
+          <text class="p-tag hl">{{item.tags[0]}}</text>
+          <text class="p-tag" wx:for="{{item.tags}}" wx:for-index="ti" wx:for-item="tag" wx:if="{{ti>0}}" wx:key="ti">{{tag}}</text>
+        </view>
+        <view class="player-stats">
+          <text>⭐{{item.rating}}</text>
+          <text>📋{{item.orders}}单</text>
+          <text>🏆{{item.winrate}}</text>
+        </view>
+      </view>
+      <view class="player-right">
+        <view class="fav-btn {{item.liked?'liked':''}}" bindtap="onFav" data-idx="{{index}}">{{item.liked?'❤️':'🤍'}}</view>
+        <view class="player-price">¥{{item.price}}<text class="price-unit">/{{item.unit}}</text></view>
+        <view class="order-btn {{item.online=='off'?'disabled':''}}" bindtap="onOrder" data-idx="{{index}}">
+          {{item.online=='busy'?'排队中':'下单'}}
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 排行榜 -->
+  <view class="section-hd" style="margin-top:30rpx">
+    <view class="section-title">大神排行榜</view>
+    <text class="section-more">完整榜单 ›</text>
+  </view>
+  <view class="rank-list">
+    <view class="rank-item" wx:for="{{ranks}}" wx:key="name">
+      <view class="rank-num {{item.cls}}">{{index+1}}</view>
+      <view class="rank-avatar">{{item.emoji}}</view>
+      <view class="rank-info">
+        <text class="rank-name">{{item.name}}</text>
+        <text class="rank-desc">{{item.desc}}</text>
+      </view>
+      <text class="rank-price">¥{{item.price}}/局</text>
+    </view>
+  </view>
+
+  <!-- 平台保障 -->
+  <view class="guarantee">
+    <view class="g-item"><text class="g-icon">✅</text><text>实名认证</text></view>
+    <view class="g-item"><text class="g-icon">🛡️</text><text>技能考核</text></view>
+    <view class="g-item"><text class="g-icon">💰</text><text>不满意退款</text></view>
+    <view class="g-item"><text class="g-icon">📞</text><text>7×24客服</text></view>
+  </view>
+</view>

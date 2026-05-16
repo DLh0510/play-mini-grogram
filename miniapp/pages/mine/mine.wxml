@@ -1,0 +1,36 @@
+<view class="container {{theme==='light'?'theme-light':'theme-dark'}}">
+  <!-- 用户信息 -->
+  <view class="user-card" wx:if="{{isLoggedIn && userInfo}}">
+    <view class="user-avatar">{{userInfo.nickname[0] || '?'}}</view>
+    <view class="user-info">
+      <text class="user-name">{{userInfo.nickname}}</text>
+      <text class="user-role">{{userInfo.role===2?'打手':userInfo.role>=3?'管理员':'老板'}}</text>
+    </view>
+    <view class="user-score">信用分 {{userInfo.creditScore}}</view>
+  </view>
+
+  <!-- 未登录 -->
+  <view class="login-card" wx:if="{{!isLoggedIn}}">
+    <view class="login-icon">👤</view>
+    <text class="login-text">登录后享受更多服务</text>
+    <view class="login-btn" bindtap="onLogin">微信一键登录</view>
+  </view>
+
+  <!-- 菜单 -->
+  <view class="menu-list">
+    <view class="menu-item" wx:for="{{menuItems}}" wx:key="title" bindtap="onMenuClick" data-item="{{item}}">
+      <view class="menu-icon">{{item.icon}}</view>
+      <text class="menu-title">{{item.title}}</text>
+      <text class="menu-arrow">›</text>
+    </view>
+  </view>
+
+  <!-- 退出登录 -->
+  <view class="theme-switch" bindtap="onSwitchTheme">
+    <text class="menu-icon">🎨</text>
+    <text class="menu-title">切换主题：{{theme==='dark'?'深色':'浅色'}}</text>
+    <text class="menu-arrow">›</text>
+  </view>
+
+  <view class="logout-btn" wx:if="{{isLoggedIn}}" bindtap="onLogout">退出登录</view>
+</view>

@@ -1,0 +1,51 @@
+<view class="container {{theme==='light'?'theme-light':'theme-dark'}}">
+  <!-- 游戏列表 -->
+  <view class="game-list">
+    <view class="game-item {{currentGameId===item.id?'active':''}}" wx:for="{{games}}" wx:key="id" bindtap="onGameClick" data-id="{{item.id}}">
+      <view class="game-icon" style="background:{{item.color}}">{{item.icon}}</view>
+      <text class="game-name">{{item.name}}</text>
+    </view>
+  </view>
+
+  <!-- 等级体系 -->
+  <view class="section-hd" wx:if="{{levels.length>0}}">
+    <view class="section-title">等级体系</view>
+  </view>
+  <view class="level-list">
+    <view class="level-item" wx:for="{{levels}}" wx:key="id">
+      <view class="level-name">{{item.name}}</view>
+      <view class="level-req">KD≥ {{item.minKd}} · 击杀≥ {{item.minKills}} · 胜率≥ {{item.minWinRate}}%</view>
+      <view class="level-price">¥{{item.priceFloor}} - ¥{{item.priceCeiling}}</view>
+    </view>
+  </view>
+
+  <!-- 该游戏玩家 -->
+  <view class="section-hd">
+    <view class="section-title">在线打手</view>
+    <text class="section-more">共 {{players.length}} 人</text>
+  </view>
+  <view class="player-list">
+    <view class="player-card" wx:for="{{players}}" wx:key="id" bindtap="onPlayerClick" data-id="{{item.id}}">
+      <view class="player-avatar">
+        <view class="avatar-circle" style="background:{{item.color}}">{{item.name[0]}}</view>
+        <view class="online-dot {{item.online}}"></view>
+      </view>
+      <view class="player-info">
+        <view class="player-top">
+          <text class="player-name">{{item.name}}</text>
+          <text class="player-level">{{item.level}}</text>
+        </view>
+        <view class="player-stats">
+          <text>⭐{{item.rating}}</text>
+          <text>📋{{item.orders}}单</text>
+          <text>🏆{{item.winrate}}</text>
+        </view>
+      </view>
+      <view class="player-right">
+        <view class="player-price">¥{{item.price}}<text class="price-unit">/{{item.unit}}</text></view>
+      </view>
+    </view>
+  </view>
+
+  <view wx:if="{{players.length===0}}" class="empty">暂无在线打手</view>
+</view>

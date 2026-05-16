@@ -1,0 +1,52 @@
+page { background: #f5f5f7; }
+.container { padding: 20rpx 24rpx 40rpx; min-height:100vh; }
+.theme-dark { background:#0a0a16; color:#f0f0f5; }
+.theme-light { background:#f5f5f7; color:#1a1a2e; }
+
+/* 用户卡片 */
+.user-card { display:flex; align-items:center; background:linear-gradient(135deg,#1a1040,#0d1a3a); border-radius:24rpx; padding:36rpx; margin-bottom:28rpx; gap:20rpx; border:1rpx solid rgba(139,92,246,0.2); }
+.user-avatar { width:96rpx; height:96rpx; border-radius:50%; background:linear-gradient(135deg,#8b5cf6,#6366f1); display:flex; align-items:center; justify-content:center; font-size:40rpx; font-weight:bold; color:#fff; flex-shrink:0; }
+.user-info { flex:1; }
+.user-name { font-size:32rpx; font-weight:800; color:#f0f0f5; display:block; margin-bottom:6rpx; }
+.user-role { font-size:22rpx; color:#a78bfa; background:rgba(139,92,246,0.15); padding:4rpx 16rpx; border-radius:8rpx; }
+.user-score { font-size:22rpx; color:#f59e0b; font-weight:600; }
+
+/* 登录卡片 */
+.login-card { display:flex; flex-direction:column; align-items:center; background:linear-gradient(135deg,#1a1040,#0d1a3a); border-radius:24rpx; padding:60rpx 36rpx; margin-bottom:28rpx; border:1rpx solid rgba(139,92,246,0.1); }
+.login-icon { font-size:80rpx; margin-bottom:20rpx; }
+.login-text { font-size:26rpx; color:#a0a0c0; margin-bottom:28rpx; }
+.login-btn { background:linear-gradient(135deg,#8b5cf6,#6366f1); color:#fff; font-size:28rpx; padding:18rpx 60rpx; border-radius:40rpx; font-weight:600; box-shadow:0 8rpx 30rpx rgba(139,92,246,0.4); }
+
+/* 菜单 */
+.menu-list { background:#14142a; border-radius:20rpx; overflow:hidden; border:1rpx solid rgba(255,255,255,0.05); }
+.menu-item { display:flex; align-items:center; padding:28rpx 24rpx; border-bottom:1rpx solid rgba(255,255,255,0.04); }
+.menu-item:last-child { border-bottom:none; }
+.menu-icon { font-size:36rpx; margin-right:20rpx; }
+.menu-title { flex:1; font-size:28rpx; color:#e0e0f0; }
+.menu-arrow { font-size:28rpx; color:#6a6a8a; }
+
+/* 退出登录 */
+.logout-btn { margin-top:40rpx; text-align:center; font-size:28rpx; color:#ef4444; padding:24rpx; background:#14142a; border-radius:20rpx; border:1rpx solid rgba(239,68,68,0.2); }
+
+.theme-switch { display:flex; align-items:center; padding:24rpx 32rpx; background:#14142a; border-radius:20rpx; margin:20rpx 24rpx; gap:16rpx; }
+.theme-switch .menu-title { flex:1; font-size:28rpx; color:#f0f0f5; }
+.theme-switch .menu-icon { font-size:36rpx; }
+.theme-switch .menu-arrow { font-size:28rpx; color:#6a6a8a; }
+
+/* ========== Light Theme ========== */
+.theme-light { background:#f5f5f7; }
+.theme-light .user-card { background:linear-gradient(135deg,#eff6ff,#e0e7ff); border-color:rgba(59,130,246,0.2); }
+.theme-light .user-avatar { background:linear-gradient(135deg,#3b82f6,#2563eb); }
+.theme-light .user-name { color:#1a1a2e; }
+.theme-light .user-role { color:#3b82f6; background:rgba(59,130,246,0.1); }
+.theme-light .user-score { color:#e65100; }
+.theme-light .login-card { background:linear-gradient(135deg,#eff6ff,#e0e7ff); border-color:rgba(59,130,246,0.15); }
+.theme-light .login-text { color:#666; }
+.theme-light .login-btn { background:linear-gradient(135deg,#3b82f6,#2563eb); box-shadow:0 6rpx 20rpx rgba(59,130,246,0.3); }
+.theme-light .menu-list { background:#fff; border-color:#eee; }
+.theme-light .menu-item { border-bottom-color:#f0f0f0; }
+.theme-light .menu-title { color:#1a1a2e; }
+.theme-light .menu-arrow { color:#ccc; }
+.theme-light .logout-btn { background:#fff; border-color:rgba(239,68,68,0.2); }
+.theme-light .theme-switch { background:#fff; margin:20rpx 0; }
+.theme-light .theme-switch .menu-title { color:#1a1a2e; }
